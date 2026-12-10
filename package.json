@@ -34,7 +34,7 @@
         "read": "^6.0.0",
         "systeminformation": "^5.33.14",
         "tftp": "^0.1.2",
-        "ws": "^8.22.0"
+        "ws": "^8.23.0"
     },
     "devDependencies": {
         "@eslint/eslintrc": "^3.3.7",
