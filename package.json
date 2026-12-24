@@ -16,7 +16,7 @@
         "@oclif/plugin-version": "^2.4.0",
         "@types/express": "^5.0.6",
         "ansis": "^4.4.0",
-        "axios": "^1.20.0",
+        "axios": "^1.22.0",
         "bcryptjs": "^3.0.3",
         "chalk": "^6.0.1",
         "cli-cursor": "^5.0.0",
